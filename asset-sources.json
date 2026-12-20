@@ -1,0 +1,19 @@
+{
+  "mode": "Built-in image_gen",
+  "prompts": {
+    "hero": "Create a photorealistic luxury jewellery editorial photograph, landscape 3:2. A spectacular sculptural polished champagne gold ring, thick flowing split shank with a large oval brilliant diamond in an elegant low four prong setting, balanced upright diagonally on a pale warm ivory limestone slab. Ring occupies right two thirds with generous clear warm ivory space on left. Hard afternoon sunlight from upper left, beautiful long dark shadow toward lower right, subtle beige paper backdrop, macro sharp diamond facets, physically believable gold reflections, museum photography, restrained warm neutral palette. No text, no logos, no borders. This is an original fictional jewellery product.",
+    "necklace": "Photorealistic high jewellery product editorial photograph, portrait. A delicate yellow gold necklace with a single pear cut diamond pendant and tiny diamond halo, gracefully arranged on warm pale ivory plaster in soft sun, organic shadow, extraordinary material realism, uncluttered composition, full necklace fits inside photo, no text or logos.",
+    "emerald": "Photorealistic high jewellery editorial photograph, portrait. Sculptural yellow gold ring with an exquisite rectangular deep green emerald and two small baguette side diamonds, lying on rough off-white travertine stone, warm natural sunlight, detailed gemstone, generous negative space, luxury editorial still life, no text or logos.",
+    "earrings": "Photorealistic high jewellery editorial photograph, portrait. A pair of elegant small sculptural crescent hoop earrings in polished yellow gold with a fine row of pave diamonds on one edge, on warm ivory paper, beautifully arranged as two offset arcs with subtle soft shadows, high-end museum product photo, no text or logos.",
+    "atelier": "Photorealistic editorial macro photograph of adult artisan hands holding a small gold ring with fine jewellers tweezers at a dark traditional workbench. Side light, worn charcoal work surface, a few precise hand tools, extremely close cinematic crop on hands and ring, warm muted film colour, craftsmanship luxury magazine, landscape 3:2. No text, logos or watermark.",
+    "prism": "Photorealistic luxury jewellery product study, wide landscape. Single thick sculptural polished yellow gold ring with flowing split shank and large oval brilliant diamond in low four prong setting. Ring standing upright in a three-quarter side view on very dark deep emerald green seamless surface, black emerald background, beautiful controlled studio light reveals accurate gold reflections and diamond facets. Subject centered and completely visible, generous space around it, extremely high quality macro jewellery photography. No text, logos, borders."
+  },
+  "sources": {
+    "hero": "C:\\Users\\dev\\.codex\\generated_images\\01a29202-8cc4-7b30-a39e-4696bbf6f058\\exec-4497d504-a3fd-40c9-a511-f3e8192a73d4.png",
+    "necklace": "C:\\Users\\dev\\.codex\\generated_images\\01a29202-8cc4-7b30-a39e-4696bbf6f058\\exec-57d1412a-2719-467c-8131-c34c750d982a.png",
+    "emerald": "C:\\Users\\dev\\.codex\\generated_images\\01a29202-8cc4-7b30-a39e-4696bbf6f058\\exec-9f370134-fcb9-40d7-a347-aaf96a5a542c.png",
+    "earrings": "C:\\Users\\dev\\.codex\\generated_images\\01a29202-8cc4-7b30-a39e-4696bbf6f058\\exec-ffe9782e-15da-46dc-8cd5-78e4a6d8b5ae.png",
+    "atelier": "C:\\Users\\dev\\.codex\\generated_images\\01a29202-8cc4-7b30-a39e-4696bbf6f058\\exec-64a6902c-ce0f-4bd1-b59a-5e8d358907b2.png",
+    "prism": "C:\\Users\\dev\\.codex\\generated_images\\01a29202-8cc4-7b30-a39e-4696bbf6f058\\exec-ce19336b-f3f2-45fc-b14b-3802b8c550ae.png"
+  }
+}

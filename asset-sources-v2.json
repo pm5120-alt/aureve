@@ -1,0 +1,11 @@
+{
+  "mode": "Built-in image_gen",
+  "prompts": {
+    "solstice-cutout": "Use case product-mockup. Create an extraordinarily realistic luxury jewellery product photograph of a single sculptural champagne-yellow gold ring with a flowing double split shank and a large oval brilliant white diamond held in four refined low prongs. Whole ring fully visible, frontal three-quarter angle, diagonally tilted 22 degrees clockwise, crystal facets razor sharp, bright natural gold highlights and deeply dimensional dark reflections, glossy but realistic. Composition isolated centered with generous padding, square frame. Genuinely transparent background, no ground plane, no cast shadow, no lettering, no logo. This is an original fictional jewellery design for a premium fashion website hero.",
+    "campaign": "Use case photorealistic-natural. Original high fashion luxury jewellery campaign close-up of an adult woman's ear, cheek, neck and hand. Cropped anonymous profile, dark sleek wet-look hair tucked behind ear, a beautiful sculptural gold crescent earring with diamond pave, hand wearing sculptural gold ring resting at neck, rich medium brown skin with natural texture, warm amber direct sun and deep cinematic shadows, background deep oxblood burgundy fabric. Intimate confident fashion editorial, contemporary sophisticated art direction, portrait 3:4, no text no logos no watermark."
+  },
+  "sources": {
+    "solstice-cutout": "C:\\Users\\dev\\.codex\\generated_images\\01a29202-8cc4-7b30-a39e-4696bbf6f058\\exec-805ef0e9-106e-49ce-8d69-8daeed2f443e.png",
+    "campaign": "C:\\Users\\dev\\.codex\\generated_images\\01a29202-8cc4-7b30-a39e-4696bbf6f058\\exec-2a8af6e4-aa93-47c1-85df-d4a57d43b602.png"
+  }
+}

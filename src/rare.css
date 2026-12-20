@@ -1,0 +1,1242 @@
+/* AUREVÉ / Rare by nature — expressive campaign direction */
+:root {
+  --wine: #4c1727;
+  --paper: #f4eddd;
+  --citron: #e9ed9b;
+  --ink: #321d24;
+  --green: #153a30;
+}
+body {
+  background: var(--paper);
+  color: var(--ink);
+}
+.announcement {
+  display: none;
+}
+header {
+  height: 100px;
+  background: var(--wine);
+  color: var(--paper);
+  border-bottom: 1px solid #f4eddd30;
+  padding: 0 4%;
+}
+header .wordmark {
+  font-size: 44px;
+  letter-spacing: 4px;
+}
+header .wordmark span {
+  font-size: 7px;
+  letter-spacing: 4px;
+}
+header nav {
+  font-size: 12px;
+  gap: 42px;
+}
+header nav a:after {
+  background: var(--paper);
+}
+.nav-actions {
+  gap: 20px;
+}
+.rare-hero {
+  --mx: 0;
+  --my: 0;
+  position: relative;
+  isolation: isolate;
+  height: calc(100svh - 100px);
+  min-height: 720px;
+  max-height: 1000px;
+  background: var(--wine);
+  color: var(--paper);
+  overflow: hidden;
+  transition:
+    background 1s,
+    color 1s;
+}
+.rare-hero:before {
+  content: "";
+  position: absolute;
+  width: 760px;
+  height: 760px;
+  top: 0;
+  left: 50%;
+  transform: translateX(-43%);
+  border-radius: 50%;
+  background: radial-gradient(ellipse, #a64e4940, transparent 67%);
+  pointer-events: none;
+  transition: background 1s;
+}
+.rare-hero.after-dark {
+  background: #142c35;
+}
+.rare-hero.after-dark:before {
+  background: radial-gradient(ellipse, #5f8fa647, transparent 67%);
+}
+.rare-topline {
+  position: absolute;
+  top: 27px;
+  left: 4%;
+  right: 4%;
+  display: flex;
+  justify-content: space-between;
+  font-size: 9px;
+  letter-spacing: 2px;
+  z-index: 3;
+}
+.rare-topline span:last-child {
+  color: #dfbfba;
+}
+.rare-hero h1 {
+  margin: 0;
+  font-weight: 400;
+}
+.rare-word {
+  position: absolute;
+  top: 30px;
+  left: 9%;
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(230px, 26vw, 430px);
+  line-height: 1;
+  letter-spacing: -0.055em;
+  text-transform: uppercase;
+  color: #f4eddd;
+  animation: rareType 1.4s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+.nature-word {
+  position: absolute;
+  bottom: 125px;
+  left: 8%;
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(70px, 9vw, 145px);
+  line-height: 0.9;
+  letter-spacing: -5px;
+  z-index: 3;
+  animation: rareType 1.4s 0.15s both;
+}
+.nature-word em {
+  color: var(--citron);
+}
+.jewel-stage {
+  position: absolute;
+  z-index: 2;
+  width: min(62vw, 860px);
+  height: min(62vw, 860px);
+  top: 43%;
+  left: 57%;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+.rare-hero .floating-jewel {
+  position: relative;
+  inset: auto;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  filter: drop-shadow(16px 40px 24px #14070c70);
+  translate: calc(var(--mx) * 20px) calc(var(--my) * 14px);
+  rotate: calc(var(--mx) * 5deg);
+  transition:
+    translate 1s cubic-bezier(0.2, 0.7, 0.2, 1),
+    rotate 1s,
+    filter 1s;
+  animation: jewelArrival 1.8s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+.after-dark .floating-jewel {
+  filter: drop-shadow(10px 32px 35px #0007) brightness(0.88) saturate(0.75);
+}
+.rare-orbit {
+  position: absolute;
+  width: 61%;
+  height: 58%;
+  left: 25%;
+  top: 17%;
+  border: 1px solid #f4eddd30;
+  border-radius: 50%;
+  rotate: -28deg;
+  z-index: 0;
+  pointer-events: none;
+}
+.rare-note {
+  position: absolute;
+  top: 36%;
+  right: 4%;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  font-size: 8px;
+  letter-spacing: 1.5px;
+  line-height: 1.7;
+  z-index: 3;
+}
+.note-line {
+  display: block;
+  width: 45px;
+  height: 1px;
+  background: #e4c3ac;
+}
+.note-line:before {
+  content: "";
+  display: block;
+  width: 5px;
+  height: 5px;
+  background: #e4c3ac;
+  border-radius: 50%;
+  transform: translateY(-2px);
+}
+.rare-story {
+  position: absolute;
+  left: 4%;
+  top: 48%;
+  display: flex;
+  gap: 18px;
+  align-items: start;
+  z-index: 3;
+}
+.small-cross {
+  font-size: 29px;
+  line-height: 1;
+  color: var(--citron);
+}
+.rare-story p {
+  font-size: 12px;
+  color: #e6d2c8;
+  line-height: 1.8;
+}
+.rare-story em {
+  color: var(--paper);
+}
+.orbit-cta {
+  position: absolute;
+  right: 7%;
+  bottom: 130px;
+  background: var(--citron);
+  color: var(--wine);
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  z-index: 4;
+  text-align: center;
+  transform: rotate(-10deg);
+  transition:
+    transform 0.5s,
+    background 0.5s;
+  box-shadow: 0 0 0 10px #e9ed9b0d;
+}
+.orbit-cta:hover {
+  transform: rotate(0) scale(1.08);
+  background: #f5f5bd;
+}
+.orbit-cta span {
+  font-size: 9px;
+  letter-spacing: 1px;
+  line-height: 1.7;
+}
+.orbit-cta em {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 28px;
+  letter-spacing: 0;
+}
+.orbit-cta svg {
+  width: 24px;
+  transform: rotate(-35deg);
+}
+.jewel-hotspot {
+  position: absolute;
+  right: 24%;
+  bottom: 110px;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  z-index: 4;
+  text-align: left;
+}
+.hotspot-circle {
+  width: 35px;
+  height: 35px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #f4eddd88;
+  border-radius: 50%;
+  transition:
+    background 0.3s,
+    rotate 0.3s;
+}
+.jewel-hotspot:hover .hotspot-circle {
+  background: #ffffff20;
+  rotate: 90deg;
+}
+.jewel-hotspot > span:last-child {
+  font-size: 8px;
+  letter-spacing: 1.1px;
+}
+.jewel-hotspot small {
+  display: block;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 17px;
+  font-style: italic;
+  letter-spacing: 0;
+  margin-top: 6px;
+  color: #e5c8bc;
+}
+.rare-bottom {
+  position: absolute;
+  bottom: 0;
+  left: 4%;
+  right: 4%;
+  height: 72px;
+  border-top: 1px solid #f4eddd35;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  font-size: 8px;
+  letter-spacing: 1.3px;
+  z-index: 4;
+}
+.rare-bottom > a {
+  display: flex;
+  gap: 22px;
+  align-items: center;
+}
+.rare-bottom > a span {
+  font-size: 24px;
+}
+.light-switch {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.light-switch > span {
+  font-size: 7px;
+  margin-right: 12px;
+  color: #dfc9bd;
+}
+.light-switch button {
+  font-size: 9px;
+  letter-spacing: 0;
+  padding: 10px 14px;
+  border: 1px solid #f4eddd55;
+  border-radius: 20px;
+  color: var(--paper);
+  transition:
+    background 0.4s,
+    color 0.4s;
+}
+.light-switch button[aria-pressed="true"] {
+  background: var(--paper);
+  color: var(--wine);
+}
+.edition {
+  color: #dfc9bd;
+}
+@keyframes rareType {
+  from {
+    opacity: 0;
+    transform: translateY(70px);
+    filter: blur(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+    filter: blur(0);
+  }
+}
+@keyframes jewelArrival {
+  from {
+    opacity: 0;
+    transform: translateY(100px) rotate(-15deg) scale(0.8);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.manifesto {
+  padding: 0 6% 110px;
+  background: var(--paper);
+  overflow: hidden;
+}
+.feeling-ribbon {
+  display: flex;
+  gap: 42px;
+  width: max-content;
+  margin: 0 -10vw 85px;
+  padding: 22px 0;
+  border-bottom: 1px solid #4c172730;
+  color: var(--wine);
+  align-items: center;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 40px;
+  letter-spacing: -1px;
+}
+.feeling-ribbon i {
+  font-size: 30px;
+  color: #9b6142;
+  font-style: normal;
+}
+.manifesto-layout {
+  display: grid;
+  grid-template-columns: 1.25fr 1fr;
+  gap: 9%;
+  align-items: center;
+  max-width: 1450px;
+  margin: auto;
+}
+.manifesto-copy .eyebrow {
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+.manifesto-copy h2 {
+  font-size: clamp(60px, 6.7vw, 103px);
+  line-height: 0.98;
+  letter-spacing: -4px;
+}
+.manifesto-copy h2 em {
+  color: #9d463f;
+}
+.manifesto-copy > p:not(.eyebrow) {
+  font-size: 13px;
+  margin-top: 30px;
+  line-height: 1.9;
+  color: #6c5557;
+}
+.manifesto-copy .text-link {
+  margin-top: 25px;
+  gap: 60px;
+}
+.manifesto-copy .text-link span {
+  font-size: 25px;
+}
+.campaign-wrap {
+  position: relative;
+  max-width: 470px;
+  justify-self: center;
+  width: 100%;
+}
+.campaign-arch {
+  overflow: hidden;
+  border-radius: 48% 48% 0 0;
+}
+.campaign-arch img {
+  aspect-ratio: 0.78;
+  object-fit: cover;
+  transition: transform 1.3s;
+}
+.campaign-arch:hover img {
+  transform: scale(1.05);
+}
+.campaign-side {
+  position: absolute;
+  left: -30px;
+  top: 50%;
+  writing-mode: vertical-rl;
+  rotate: 180deg;
+  font-size: 8px;
+  letter-spacing: 2px;
+}
+.campaign-caption {
+  display: block;
+  margin-top: 16px;
+  font-size: 8px;
+  letter-spacing: 1.5px;
+}
+.campaign-stamp {
+  position: absolute;
+  bottom: 55px;
+  left: -65px;
+  width: 150px;
+  height: 150px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: var(--citron);
+  color: var(--wine);
+  font-family: "Cormorant Garamond", serif;
+  font-size: 30px;
+  line-height: 0.95;
+  transform: rotate(-14deg);
+  box-shadow: 0 0 0 6px var(--paper);
+}
+.campaign-stamp em {
+  font-size: 38px;
+}
+.campaign-stamp > span {
+  font-family: "DM Sans", sans-serif;
+  font-size: 7px;
+  letter-spacing: 2px;
+  margin-top: 14px;
+}
+.collections {
+  background: #e9dfcc;
+  padding-top: 85px;
+  padding-bottom: 100px;
+  border-top: 1px solid #bba99b55;
+}
+.section-heading h2 {
+  font-size: clamp(60px, 7.5vw, 108px);
+  letter-spacing: -4px;
+}
+.section-heading .eyebrow {
+  font-size: 9px;
+}
+.section-heading > p {
+  color: #6b5253;
+  font-size: 12px;
+  max-width: 230px;
+}
+.tabs {
+  border-color: #b8a69b;
+  gap: 35px;
+}
+.tabs button {
+  font-size: 12px;
+  color: #695155;
+}
+.tabs button.selected {
+  color: var(--wine);
+}
+.tabs .selected:after {
+  background: var(--wine);
+  height: 2px;
+}
+.product-grid {
+  display: flex;
+  gap: 12px;
+  align-items: stretch;
+}
+.product {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+  height: 500px;
+  background: #f1e8d8;
+  overflow: hidden;
+  transition: flex 0.7s cubic-bezier(0.2, 0.7, 0.2, 1);
+  padding: 0 !important;
+}
+.product:hover,
+.product:focus-within {
+  flex: 1.6;
+}
+.product-photo,
+.image-button {
+  height: 100%;
+}
+.product-photo img {
+  height: 100%;
+  aspect-ratio: auto;
+  object-position: center;
+}
+.product-hero img {
+  object-position: 65%;
+}
+.image-button:after {
+  content: "";
+  position: absolute;
+  inset: 40% 0 0;
+  background: linear-gradient(transparent, #f4eddded);
+  pointer-events: none;
+}
+.product-info {
+  position: absolute;
+  bottom: 27px;
+  left: 22px;
+  right: 22px;
+  margin: 0;
+  display: block;
+  pointer-events: none;
+  z-index: 2;
+}
+.product-info button {
+  pointer-events: auto;
+}
+.product-info .tiny {
+  font-size: 8px;
+  letter-spacing: 1px;
+}
+.product-info h3 {
+  font-size: clamp(36px, 3.8vw, 60px);
+  margin: 6px 0 15px;
+  letter-spacing: -1px;
+}
+.product-info > span {
+  display: block;
+  text-align: left;
+  font-size: 12px;
+}
+.product-info small {
+  display: none;
+}
+.product-number {
+  font-size: 11px;
+  left: 20px;
+  top: 22px;
+}
+.save {
+  top: 8px;
+  right: 8px;
+}
+.save svg {
+  width: 19px;
+}
+.discover {
+  display: none;
+}
+.filtered .product {
+  max-width: 700px;
+  height: 530px;
+}
+.filtered .product-photo img {
+  object-position: center 57%;
+}
+.filtered .product-info {
+  left: 35px;
+}
+.filtered .product-info h3 {
+  font-size: 65px;
+}
+.prism {
+  background: #143a30;
+  padding-top: 40px;
+  padding-bottom: 65px;
+}
+.prism-top {
+  border-color: #d9ddbb50;
+}
+.prism-top .eyebrow {
+  font-size: 9px;
+  color: #e9ed9b;
+}
+.prism-layout {
+  grid-template-columns: 40% 60%;
+  padding-top: 50px;
+}
+.prism-copy h2 {
+  font-size: clamp(50px, 6vw, 90px);
+  letter-spacing: -3px;
+}
+.prism-copy h2 em {
+  color: var(--citron);
+}
+.prism-copy > p {
+  font-size: 13px;
+}
+.prism-photo {
+  border-radius: 50% 50% 0 0;
+  aspect-ratio: 1.1;
+}
+.prism-photo img {
+  object-fit: cover;
+}
+.prism-caption {
+  font-size: 9px;
+  line-height: 1.7;
+}
+.view-controls button {
+  font-size: 12px;
+}
+.prism-copy .text-link {
+  font-size: 12px;
+}
+.exposure-control {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 230px;
+  margin: 25px 0;
+}
+.exposure-control span {
+  font-size: 8px;
+  letter-spacing: 1.3px;
+  color: #e3e9cf;
+}
+.exposure-control input {
+  width: 100%;
+  accent-color: var(--citron);
+  cursor: ew-resize;
+}
+.prism-photo img {
+  filter: brightness(var(--exposure, 1));
+}
+.atelier {
+  background: var(--paper);
+  padding-top: 130px;
+  padding-bottom: 130px;
+  gap: 10%;
+}
+.atelier-copy h2 {
+  font-size: clamp(60px, 6vw, 88px);
+  letter-spacing: -3px;
+}
+.atelier-copy h2 em {
+  color: #97493f;
+}
+.atelier-image {
+  rotate: -3deg;
+  box-shadow: 18px 18px 0 #ded1ba;
+}
+.atelier-image > span {
+  font-size: 9px;
+}
+.atelier-copy > p:not(.eyebrow) {
+  font-size: 13px;
+}
+.closing {
+  background: var(--wine);
+  color: var(--paper);
+  padding: 95px 20px 100px;
+  position: relative;
+  overflow: hidden;
+}
+.closing .eyebrow {
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+.closing h2 {
+  font-size: clamp(65px, 8vw, 120px);
+  letter-spacing: -3px;
+}
+.closing h2 em {
+  color: var(--citron);
+}
+.closing .button.dark {
+  background: var(--citron);
+  color: var(--wine);
+  border-radius: 40px;
+  padding: 20px 30px;
+  font-size: 12px;
+}
+.closing .button:hover {
+  background: var(--paper);
+}
+footer {
+  background: var(--paper);
+}
+.footer-top .wordmark {
+  font-size: 55px;
+}
+.footer-top {
+  padding-bottom: 65px;
+}
+.footer-top .wordmark span {
+  font-size: 7px;
+}
+.footer-bottom {
+  font-size: 9px;
+}
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .feeling-ribbon {
+      animation: ribbonTravel linear both;
+      animation-timeline: view();
+      animation-range: entry 0% exit 100%;
+    }
+    @keyframes ribbonTravel {
+      from {
+        transform: translateX(0);
+      }
+      to {
+        transform: translateX(-15%);
+      }
+    }
+  }
+}
+@media (min-width: 1600px) {
+  .rare-word {
+    left: 14%;
+  }
+  .nature-word {
+    left: 12%;
+  }
+  .rare-story {
+    left: 8%;
+  }
+}
+@media (max-width: 1100px) {
+  .rare-hero {
+    min-height: 680px;
+  }
+  .rare-word {
+    font-size: 31vw;
+    top: 65px;
+    left: 5%;
+  }
+  .jewel-stage {
+    width: 78vw;
+    height: 78vw;
+    left: 59%;
+    top: 43%;
+  }
+  .nature-word {
+    font-size: 11vw;
+    left: 5%;
+    bottom: 145px;
+  }
+  .rare-story {
+    top: 51%;
+    left: 5%;
+  }
+  .rare-note {
+    display: none;
+  }
+  .orbit-cta {
+    right: 5%;
+    width: 125px;
+    height: 125px;
+    bottom: 120px;
+  }
+  .jewel-hotspot {
+    right: 26%;
+    bottom: 95px;
+  }
+  .rare-bottom .edition {
+    display: none;
+  }
+  .manifesto-layout {
+    gap: 7%;
+  }
+  .manifesto-copy h2 {
+    font-size: 7.2vw;
+    letter-spacing: -2px;
+  }
+  .campaign-stamp {
+    width: 120px;
+    height: 120px;
+    left: -35px;
+    font-size: 25px;
+  }
+  .campaign-stamp em {
+    font-size: 31px;
+  }
+  .product {
+    height: 440px;
+  }
+  .product-info {
+    left: 15px;
+    right: 15px;
+  }
+  .product-info h3 {
+    font-size: 37px;
+  }
+  .prism-copy h2 {
+    font-size: 6.5vw;
+  }
+  .prism-caption {
+    font-size: 8px;
+  }
+}
+@media (max-width: 700px) {
+  header {
+    height: 85px;
+    padding: 0 6%;
+  }
+  header .wordmark {
+    font-size: 32px;
+  }
+  header .wordmark span {
+    font-size: 5px;
+    letter-spacing: 3px;
+  }
+  .nav-actions {
+    gap: 5px;
+  }
+  .rare-hero {
+    height: 770px;
+    min-height: 0;
+    max-height: none;
+  }
+  .rare-topline {
+    top: 20px;
+    left: 6%;
+    right: 6%;
+    font-size: 7px;
+    letter-spacing: 1.2px;
+  }
+  .rare-topline span:last-child {
+    display: none;
+  }
+  .rare-word {
+    top: 45px;
+    left: 5%;
+    font-size: 49vw;
+    letter-spacing: -0.065em;
+  }
+  .jewel-stage {
+    width: 123vw;
+    height: 123vw;
+    top: 34%;
+    left: 52%;
+  }
+  .rare-orbit {
+    width: 102%;
+    height: 40%;
+    left: 3%;
+    top: 16%;
+    rotate: -28deg;
+  }
+  .rare-hero .floating-jewel {
+    filter: drop-shadow(12px 25px 18px #14070c70);
+  }
+  .nature-word {
+    font-size: 21vw;
+    bottom: 244px;
+    left: 6%;
+    letter-spacing: -3px;
+    z-index: 3;
+    white-space: nowrap;
+  }
+  .rare-story {
+    left: 6%;
+    top: auto;
+    bottom: 134px;
+    gap: 12px;
+  }
+  .rare-story p {
+    font-size: 11px;
+    line-height: 1.7;
+  }
+  .small-cross {
+    font-size: 24px;
+  }
+  .orbit-cta {
+    width: 112px;
+    height: 112px;
+    right: 7%;
+    bottom: 135px;
+    gap: 5px;
+  }
+  .orbit-cta span {
+    font-size: 8px;
+  }
+  .orbit-cta em {
+    font-size: 25px;
+  }
+  .orbit-cta svg {
+    width: 20px;
+  }
+  .jewel-hotspot {
+    right: auto;
+    left: 6%;
+    bottom: 91px;
+    gap: 8px;
+  }
+  .jewel-hotspot .hotspot-circle {
+    height: 25px;
+    width: 25px;
+  }
+  .jewel-hotspot svg {
+    width: 15px;
+  }
+  .jewel-hotspot > span:last-child {
+    font-size: 7px;
+    letter-spacing: 1px;
+  }
+  .jewel-hotspot small {
+    display: none;
+  }
+  .rare-bottom {
+    left: 6%;
+    right: 6%;
+    height: 70px;
+    gap: 10px;
+  }
+  .rare-bottom > a {
+    font-size: 0;
+    gap: 0;
+  }
+  .rare-bottom > a span {
+    font-size: 25px;
+  }
+  .light-switch {
+    gap: 6px;
+  }
+  .light-switch > span {
+    font-size: 6px;
+    margin-right: 5px;
+    letter-spacing: 1px;
+  }
+  .light-switch button {
+    font-size: 8px;
+    padding: 9px 10px;
+  }
+  .manifesto {
+    padding: 0 7% 65px;
+  }
+  .feeling-ribbon {
+    font-size: 29px;
+    padding: 18px 0;
+    gap: 25px;
+    margin-bottom: 55px;
+  }
+  .feeling-ribbon i {
+    font-size: 21px;
+  }
+  .manifesto-layout {
+    display: flex;
+    flex-direction: column;
+    gap: 45px;
+  }
+  .manifesto-copy {
+    width: 100%;
+  }
+  .manifesto-copy h2 {
+    font-size: 58px;
+    letter-spacing: -2px;
+  }
+  .manifesto-copy .eyebrow {
+    font-size: 7px;
+    letter-spacing: 1.5px;
+  }
+  .manifesto-copy > p:not(.eyebrow) {
+    font-size: 12px;
+    margin-top: 24px;
+  }
+  .manifesto-copy .text-link {
+    margin-top: 16px;
+    font-size: 11px;
+  }
+  .campaign-wrap {
+    width: 82%;
+    margin-left: 10%;
+  }
+  .campaign-stamp {
+    width: 120px;
+    height: 120px;
+    bottom: 45px;
+    left: -43px;
+  }
+  .campaign-caption {
+    font-size: 6px;
+    letter-spacing: 1px;
+  }
+  .campaign-side {
+    font-size: 6px;
+    left: -22px;
+  }
+  .collections {
+    padding: 60px 5% 65px;
+  }
+  .section-heading h2 {
+    font-size: 57px;
+    letter-spacing: -2.5px;
+  }
+  .section-heading .eyebrow {
+    font-size: 7px;
+  }
+  .section-heading > p {
+    font-size: 11px;
+    max-width: none;
+    margin-top: 20px;
+  }
+  .tabs {
+    gap: 24px;
+  }
+  .tabs button {
+    font-size: 11px;
+  }
+  .product-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+  .product {
+    height: 310px;
+  }
+  .product:nth-child(even) {
+    margin-top: 25px;
+  }
+  .product:hover,
+  .product:focus-within {
+    flex: 1;
+  }
+  .product-info {
+    left: 13px;
+    right: 10px;
+    bottom: 19px;
+  }
+  .product-info .tiny {
+    font-size: 7px;
+    letter-spacing: 0.3px;
+  }
+  .product-info h3 {
+    font-size: 32px;
+    margin: 4px 0 8px;
+  }
+  .product-info > span {
+    font-size: 11px;
+    margin-top: 0;
+  }
+  .product-number {
+    font-size: 8px;
+    top: 15px;
+    left: 12px;
+  }
+  .save {
+    top: 3px;
+    right: 2px;
+  }
+  .save svg {
+    width: 16px;
+  }
+  .filtered {
+    grid-template-columns: 1fr;
+  }
+  .filtered .product {
+    height: 430px;
+    max-width: none;
+    margin: 0;
+  }
+  .filtered .product-info h3 {
+    font-size: 52px;
+  }
+  .prism {
+    padding: 32px 6% 40px;
+  }
+  .prism-layout {
+    display: flex;
+    padding-top: 35px;
+    gap: 10px;
+  }
+  .prism-copy h2 {
+    font-size: 64px;
+    letter-spacing: -3px;
+  }
+  .prism-copy > p {
+    font-size: 12px;
+  }
+  .prism-top .eyebrow {
+    font-size: 8px;
+  }
+  .view-controls {
+    margin-top: 28px;
+  }
+  .view-controls button {
+    font-size: 11px;
+  }
+  .exposure-control {
+    max-width: none;
+    margin: 22px 0;
+  }
+  .prism-copy .text-link {
+    margin-bottom: 20px;
+  }
+  .prism-photo {
+    aspect-ratio: 0.95;
+    margin: 0;
+  }
+  .prism-caption {
+    font-size: 7px;
+    gap: 8px;
+  }
+  .atelier {
+    padding: 75px 7%;
+    gap: 55px;
+  }
+  .atelier-image {
+    rotate: -2deg;
+    box-shadow: 10px 10px 0 #ded1ba;
+    width: 94%;
+  }
+  .atelier-copy h2 {
+    font-size: 61px;
+    letter-spacing: -2px;
+  }
+  .atelier-copy > p:not(.eyebrow) {
+    font-size: 12px;
+  }
+  .closing {
+    padding: 65px 6% 70px;
+  }
+  .closing h2 {
+    font-size: 64px;
+    line-height: 1;
+    letter-spacing: -2px;
+  }
+  .closing .eyebrow {
+    font-size: 7px;
+    letter-spacing: 1.3px;
+  }
+  .closing .button.dark {
+    font-size: 11px;
+    padding: 17px 23px;
+  }
+  .footer-top .wordmark {
+    font-size: 36px;
+  }
+  .footer-top .wordmark span {
+    font-size: 5px;
+  }
+  .footer-top {
+    padding-bottom: 35px;
+  }
+  .footer-bottom {
+    font-size: 9px;
+  }
+}
+@media (max-width: 375px) {
+  .rare-hero {
+    height: 730px;
+  }
+  .nature-word {
+    bottom: 235px;
+  }
+  .jewel-stage {
+    top: 33%;
+  }
+  .rare-story {
+    bottom: 130px;
+  }
+  .orbit-cta {
+    bottom: 131px;
+    width: 104px;
+    height: 104px;
+  }
+  .manifesto-copy h2 {
+    font-size: 53px;
+  }
+  .product {
+    height: 290px;
+  }
+  .section-heading h2 {
+    font-size: 52px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .rare-hero .floating-jewel {
+    translate: none;
+    rotate: none;
+  }
+  .rare-word,
+  .nature-word {
+    animation: none;
+  }
+  .feeling-ribbon {
+    animation: none;
+  }
+}
+header {
+  transition: background 1s;
+}
+body:has(.after-dark) header {
+  background: #142c35;
+}
+@media (max-width: 700px) {
+  .rare-word {
+    font-size: 40vw;
+    left: 4%;
+    top: 65px;
+  }
+  .jewel-stage {
+    width: 112vw;
+    height: 112vw;
+  }
+}
+.rare-hero h1{height:100%;pointer-events:none}
