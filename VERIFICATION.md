@@ -40,7 +40,7 @@ The `artifacts/` folder includes hero, introduction, collections, Prism, atelier
 
 ## Deliberate limits
 
-- No public deployment or actual competition submission.
+- Public deployment: https://aureve-bay.vercel.app/ (Vercel). No actual competition submission was made.
 - No backend, account, checkout, payment or real gemstones/certification claims.
 - Prism is generated photography, not a rotatable 3D model.
 - Finish controls update the saved selection, not the photo's metal color.

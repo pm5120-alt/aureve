@@ -18,7 +18,10 @@ npm run build
 npm run preview
 ```
 
-The production website is in `dist/`. Serve that folder over HTTP; opening `index.html` directly with `file://` is unsupported. Deploy to a static host at the domain root using build command `npm run build` and output folder `dist`. No environment variables, database, payment service, or API keys are needed. No public deployment was made.
+The production website is in `dist/`. Serve that folder over HTTP; opening `index.html` directly with `file://` is unsupported. Deploy to a static host at the domain root using build command `npm run build` and output folder `dist`. No environment variables, database, payment service, or API keys are needed.
+
+GitHub: https://github.com/pm5120-alt/aureve  
+Live site: https://aureve-bay.vercel.app/
 
 ## Implemented experience
 
